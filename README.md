@@ -45,6 +45,3 @@ It is a beginner-friendly web project created to practice HTML and CSS concepts 
 - Make the website more mobile-friendly
 - Add more detailed information about campus facilities
 
-## 👩‍💻 Created By
-
-Spoorthi Reddy
