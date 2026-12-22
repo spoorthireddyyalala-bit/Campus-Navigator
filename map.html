@@ -1,157 +1,236 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Campus Map | Campus Navigator</title>
 
-    <link rel="stylesheet" href="css/style.css">
-
+    <link rel="stylesheet" href="./css/style.css">
 </head>
 
 <body>
 
-<header>
+    <!-- NAVIGATION BAR -->
 
-    <nav class="navbar">
+    <header>
+        <nav class="navbar">
 
-        <div class="logo">
-            <h2>Campus Navigator</h2>
+            <div class="logo">
+                <h2>Campus Navigator</h2>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="map.html" class="active">Campus Map</a></li>
+                <li><a href="departments.html">Departments</a></li>
+                <li><a href="facilities.html">Facilities</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- PAGE BANNER -->
+
+    <section class="page-banner">
+
+        <div class="banner-content">
+
+            <span class="section-label">EXPLORE THE CAMPUS</span>
+
+            <h1>Campus Map</h1>
+
+            <p>
+                Find your way around Bhoj Reddy Engineering College.
+            </p>
+
         </div>
 
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="map.html">Campus Map</a></li>
-            <li><a href="departments.html">Departments</a></li>
-            <li><a href="facilities.html">Facilities</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
+    </section>
 
-    </nav>
 
-</header>
+    <!-- CAMPUS MAP -->
 
-<section class="page-banner">
+    <section class="campus-map">
 
-    <h1>Campus Map</h1>
+        <div class="section-heading">
 
-    <p>
-        Navigate through Bhoj Reddy Engineering College with ease.
-    </p>
+            <h2>Explore Our Campus</h2>
 
-</section>
+            <p>
+                Get an overview of the campus layout and important locations.
+            </p>
 
-<section class="campus-map">
+        <div class="map-container map-link-container">
 
-    <h2>Campus Layout</h2>
+    <div class="map-placeholder">
+        <h3>📍 Bhoj Reddy Engineering College</h3>
 
-    <img src="https://www.mappls.com/45vc3f" alt="Campus Map">
+        <p>
+            View the college location and explore the surrounding area
+            using Mappls.
+        </p>
 
-</section>
-
-<section class="locations">
-
-    <h2>Important Locations</h2>
-
-    <div class="card-container">
-
-        <div class="card">
-
-<h3>🏢 North Block</h3>
-
-<p>
-
-Ground Floor - EEE <br>
-
-First Floor - ECE A <br>
-
-Second Floor - ECE B <br>
-
-Third Floor - CSM 
-
-</p>
-
-</div>
-
-<div class="card">
-
-<h3>🏢 South Block</h3>
-
-<p>
-
-Ground Floor - CSE A <br>
-
-First Floor - CSE B <br>
-
-Second Floor - IT A <br>
-
-Third Floor - IT B
-
-</p>
-
-</div>
-
-<div class="card">
-
-<h3>🏢 West Block</h3>
-
-<p>
-
-First & Second Floors - Library <br>
-
-Third Floor - Seminar Hall <br>
-
-Third Floor - Placement Cell
-
-</p>
-
-</div>
-
-       
-
-        <div class="card">
-            <h3>🧪 Laboratories</h3>
-            <p>Computer, Electronics and Mechanical Labs.</p>
-        </div>
-
-        <div class="card">
-            <h3>🍴 Canteen</h3>
-            <p>Food court and refreshments.</p>
-        </div>
-
-        <div class="card">
-            <h3>🏀 Sports Ground</h3>
-            <p>Outdoor sports and activities.</p>
-        </div>
-
-        <div class="card">
-            <h3> 🚗 Parking</h3>
-            <p>College transport and parking area.</p>
-        </div>
-
+        <a href="https://www.mappls.com/45vc3f"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn">
+            View Campus Map →
+        </a>
     </div>
 
-</section>
+</div>
 
-<section class="about">
+    </section>
 
-    <h2>Visitor Information</h2>
 
-    <p>
-        This map is designed to help new students, parents and visitors
-        quickly locate important places inside the college campus.
-    </p>
+    <!-- IMPORTANT LOCATIONS -->
 
-</section>
+    <section class="locations">
 
-<footer>
+        <div class="section-heading">
 
-    <p>© 2026 Campus Navigator | Designed by Spoorthi Reddy</p>
+            <h2>Important Locations</h2>
 
-</footer>
+            <p>
+                Explore the different blocks and facilities available on campus.
+            </p>
+
+        </div>
+
+
+        <div class="card-container">
+
+            <!-- NORTH BLOCK -->
+
+            <div class="card">
+
+                <h3>🏢 North Block</h3>
+
+                <p>
+                    Ground Floor - EEE<br>
+                    First Floor - ECE A<br>
+                    Second Floor - ECE B<br>
+                    Third Floor - CSM
+                </p>
+
+            </div>
+
+
+            <!-- SOUTH BLOCK -->
+
+            <div class="card">
+
+                <h3>🏢 South Block</h3>
+
+                <p>
+                    Ground Floor - CSE A<br>
+                    First Floor - CSE B<br>
+                    Second Floor - IT A<br>
+                    Third Floor - IT B
+                </p>
+
+            </div>
+
+
+            <!-- WEST BLOCK -->
+
+            <div class="card">
+
+                <h3>🏢 West Block</h3>
+
+                <p>
+                    First & Second Floors - Library<br>
+                    Third Floor - Seminar Hall<br>
+                    Third Floor - Placement Cell
+                </p>
+
+            </div>
+
+
+            <!-- LABORATORIES -->
+
+            <div class="card">
+
+                <h3>🧪 Laboratories</h3>
+
+                <p>
+                    Computer, Electronics and Mechanical Labs.
+                </p>
+
+            </div>
+
+
+            <!-- CANTEEN -->
+
+            <div class="card">
+
+                <h3>🍴 Canteen</h3>
+
+                <p>
+                    Food court and refreshments.
+                </p>
+
+            </div>
+
+
+            <!-- SPORTS GROUND -->
+
+            <div class="card">
+
+                <h3>🏀 Sports Ground</h3>
+
+                <p>
+                    Outdoor sports and activities.
+                </p>
+
+            </div>
+
+
+            <!-- PARKING -->
+
+            <div class="card">
+
+                <h3>🚗 Parking</h3>
+
+                <p>
+                    College transport and parking area.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- VISITOR INFORMATION -->
+
+    <section class="about visitor-info">
+
+        <h2>Visitor Information</h2>
+
+        <p>
+            This map is designed to help new students, parents and visitors
+            quickly locate important places inside the college campus.
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Campus Navigator. All Rights Reserved.
+        </p>
+
+    </footer>
 
 </body>
 
